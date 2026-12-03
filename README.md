@@ -11,7 +11,7 @@
 
 ```python
 class Dev:
-    nome     = "Marcos Santos"
+    nome     = "Marcos Vinicius Pereira dos Santos"
     local    = "Parnaíba, PI - Brasil"
     cargo    = "Desenvolvedor de Software"
     estudo   = "ADS @ IFPI"
