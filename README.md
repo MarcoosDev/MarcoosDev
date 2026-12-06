@@ -16,7 +16,6 @@ class Dev:
     cargo    = "Desenvolvedor de Software"
     estudo   = "ADS @ IFPI"
     foco     = ["Backend", "APIs", "Mobile"]
-    buscando = "Primeira oportunidade como dev (estágio)"
 ```
 
 - Desenvolvo **backends, APIs e apps** com Python, FastAPI, Java e Flutter
